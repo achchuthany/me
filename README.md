@@ -1,13 +1,31 @@
-# Personal Portfolio Website - www.achchuthan.lk
+# Personal Portfolio Website - Yogarajah Achchuthan
 
-A modern, responsive personal portfolio website built with React, Tailwind CSS, and Vite. Features a clean, Apple-inspired design with dark mode support and accessibility-first approach.
+A comprehensive, modern personal portfolio website built with React, Tailwind CSS, and Vite. This project showcases professional work, academic contributions, and technical expertise with a clean, responsive design and comprehensive content management.
 
-## 🚀 Features
+🌐 **Live Website**: [www.achchuthan.lk](https://www.achchuthan.lk)  
+📱 **GitHub**: [github.com/achchuthany/me](https://github.com/achchuthany/me)
 
-- **Modern Design**: Clean, minimal design with smooth animations and transitions
-- **Responsive**: Fully responsive layout that works on all devices
-- **Dark Mode**: Built-in dark/light mode toggle with system preference detection
-- **Accessibility**: WCAG compliant with proper semantic HTML and ARIA labels
+## ✨ Key Features
+
+### 🎨 Design & UX
+- **Modern UI**: Apple-inspired clean design with smooth animations
+- **Responsive Design**: Optimized for all devices (mobile, tablet, desktop)
+- **Dark/Light Mode**: Comprehensive theme system with user preference detection
+- **Accessibility**: WCAG compliant with semantic HTML and ARIA labels
+- **Performance**: Optimized for fast loading and smooth interactions
+
+### 📄 Content Management
+- **8 Complete Pages**: Home, About, Teaching, Work, Administration, Projects, Blog, Contact
+- **Dynamic Content**: JSON-driven content for easy updates
+- **Blog System**: Full blog with individual post pages and comprehensive content
+- **Real Data Integration**: Actual content from professional work and academic contributions
+
+### 🔧 Technical Features
+- **Modern React**: Built with React 18 and modern hooks
+- **Routing**: Complete navigation system with React Router
+- **Theme System**: Advanced dark/light mode with Tailwind CSS
+- **SEO Optimized**: Proper meta tags and semantic markup
+- **Component Architecture**: Modular, reusable components
 - **Performance**: Optimized for fast loading and smooth user experience
 - **SEO Ready**: Proper meta tags and semantic markup for search engines
 
@@ -64,22 +82,46 @@ src/
 
 ### Prerequisites
 
-- Node.js (v16 or higher)
-- npm or yarn package manager
+- Node.js (v18 or higher)
+- npm package manager
 
 ### Installation
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/achchuthan/portfolio.git
-   cd portfolio
+   git clone https://github.com/achchuthany/me.git
+   cd me
    ```
 
 2. Install dependencies:
 
    ```bash
    npm install
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open your browser and visit `http://localhost:5174`
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+The built files will be in the `dist` directory, ready for deployment.
+
+### Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build locally
+- `npm run lint` - Run ESLint for code quality
    ```
 
 3. Start the development server:
