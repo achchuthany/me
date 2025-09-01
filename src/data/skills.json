@@ -1,0 +1,50 @@
+{
+  "skills": {
+    "programming": [
+      { "name": "Java", "level": 90, "category": "Language" },
+      { "name": "C++", "level": 85, "category": "Language" },
+      { "name": "Python", "level": 85, "category": "Language" },
+      { "name": "JavaScript", "level": 90, "category": "Language" },
+      { "name": "PHP", "level": 85, "category": "Language" },
+      { "name": "HTML", "level": 95, "category": "Markup" },
+      { "name": "CSS", "level": 90, "category": "Styling" }
+    ],
+    "frameworks": [
+      { "name": "Laravel", "level": 90, "category": "Backend Framework" },
+      { "name": "Node.js", "level": 85, "category": "Runtime" },
+      { "name": "React", "level": 85, "category": "Frontend Framework" }
+    ],
+    "devops": [
+      { "name": "Docker", "level": 80, "category": "Containerization" },
+      { "name": "Kubernetes", "level": 75, "category": "Orchestration" }
+    ],
+    "tools": [
+      { "name": "Visual Studio", "level": 85, "category": "IDE" },
+      { "name": "Visual Studio Code", "level": 95, "category": "Editor" },
+      { "name": "PhpStorm", "level": 85, "category": "IDE" },
+      { "name": "Git", "level": 90, "category": "Version Control" }
+    ],
+    "systems": [
+      { "name": "Windows", "level": 90, "category": "Operating System" },
+      { "name": "Ubuntu", "level": 85, "category": "Operating System" },
+      { "name": "CentOS", "level": 80, "category": "Operating System" },
+      {
+        "name": "Linux Server Administration",
+        "level": 85,
+        "category": "System Administration"
+      }
+    ],
+    "other": [
+      { "name": "Teaching & Training", "level": 95, "category": "Education" },
+      {
+        "name": "Software Engineering",
+        "level": 90,
+        "category": "Methodology"
+      },
+      { "name": "Database Design", "level": 85, "category": "Data Management" },
+      { "name": "Web Development", "level": 90, "category": "Development" },
+      { "name": "System Analysis", "level": 85, "category": "Analysis" },
+      { "name": "Team Leadership", "level": 85, "category": "Management" }
+    ]
+  }
+}

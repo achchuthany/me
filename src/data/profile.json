@@ -1,0 +1,18 @@
+{
+  "name": "Yogarajah Achchuthan",
+  "title": "Instructor in Information Technology",
+  "tagline": "Software Engineer & Educator specializing in web development and teaching",
+  "bio": "I am a highly motivated and dedicated professional with a strong background in computer science. I completed my B.Sc. specializing in Computer Science in 2015, and went on to pursue a Master's degree in the same field at the University of Peradeniya, which I completed in 2018. With a passion for software engineering and teaching, I have gained practical experience in providing software solutions to the University of Jaffna. Currently, I am working as an Instructor in Information Technology at the Faculty of Management Studies and Commerce, where I am committed to sharing my knowledge and expertise with students.",
+  "location": "University of Jaffna, Sri Lanka",
+  "email": "achchuthany@univ.jfn.ac.lk",
+  "phone": "+94 XX XXX XXXX",
+  "website": "www.achchuthan.lk",
+  "avatar": "/assets/profile-photo.jpg",
+  "resume": "/assets/resume.pdf",
+  "social": {
+    "github": "https://github.com/achchuthany",
+    "linkedin": "https://www.linkedin.com/in/achchuthany",
+    "facebook": "https://fb.com/achchuthany",
+    "youtube": "https://www.youtube.com/channel/UCoe1-YjRXd8LC9N6mNvogZg"
+  }
+}

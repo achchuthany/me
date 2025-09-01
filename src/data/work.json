@@ -1,0 +1,209 @@
+{
+  "workExperience": [
+    {
+      "title": "Instructor in Computer Technology Grade II",
+      "organization": "Faculty of Management Studies and Commerce, University of Jaffna",
+      "period": "21/09/2020 to date",
+      "type": "current"
+    },
+    {
+      "title": "Head of Department",
+      "organization": "Department of Information and Communication Technology, Sri Lanka-German Training Institute",
+      "period": "03/07/2017 – 01/07/2020",
+      "type": "previous"
+    },
+    {
+      "title": "Lecturer Gr-II",
+      "organization": "Department of Information and Communication Technology, Sri Lanka-German Training Institute",
+      "period": "31/05/2016 – 18/09/2020",
+      "type": "previous"
+    },
+    {
+      "title": "Temporary Instructor",
+      "organization": "Department of Computer Science, University of Jaffna",
+      "period": "23/11/2015 – 11/03/2016",
+      "type": "previous"
+    },
+    {
+      "title": "Trainee Software Engineer",
+      "organization": "99x Technology, Colombo 03",
+      "period": "07/05/2015 – 06/11/2015",
+      "type": "previous"
+    }
+  ],
+  "conferences": [
+    {
+      "title": "Workshop on Containerization (Dockers and Kubernetes) and the Annual NOC Meeting",
+      "organizer": "Lanka Education and Research Network",
+      "date": "11th - 15th December 2023",
+      "location": "Information Technology Center, University of Peradeniya"
+    },
+    {
+      "title": "Workshop on Moodle Administration Essentials",
+      "organizer": "Lanka Education and Research Network",
+      "date": "07th – 09th Feb 2023",
+      "location": "Information Technology Center, University of Peradeniya"
+    },
+    {
+      "title": "Workshop on Identity Access Management",
+      "organizer": "Lanka Education and Research Network",
+      "date": "18th – 20th Feb 2020",
+      "location": "Information Technology Center, University of Peradeniya"
+    },
+    {
+      "title": "Workshop on Campus Network Best Practices",
+      "organizer": "Lanka Education and Research Network",
+      "date": "11th – 15th Mar 2019",
+      "location": "Information Technology Center, University of Peradeniya"
+    },
+    {
+      "title": "Workshop on Federated Identity Management",
+      "organizer": "Lanka Education and Research Network",
+      "date": "26th – 28th Sep 2018",
+      "location": "Faculty of Graduate Studies, General Sir John Kotelawala Defense University"
+    },
+    {
+      "title": "Workshop on Network Security",
+      "organizer": "Lanka Education and Research Network",
+      "date": "12th – 14th Jun 2018",
+      "location": "Information Technology Center, University of Peradeniya"
+    },
+    {
+      "title": "World Summit Award Global Conference",
+      "organizer": "World Summit Award",
+      "date": "2013",
+      "location": "Colombo",
+      "role": "Student Participant"
+    },
+    {
+      "title": "Workshop on Computer Science (SL-SWCS'13)",
+      "organizer": "Computer Science Workshop",
+      "date": "2013",
+      "contribution": "Presented a poster on Road Traffic Alert"
+    },
+    {
+      "title": "Application Life skills development workshop",
+      "organizer": "99x technologies",
+      "date": "2013",
+      "location": "University of Jaffna"
+    },
+    {
+      "title": "Career Guidance Workshop",
+      "organizer": "University of Jaffna",
+      "date": "2013",
+      "location": "University of Jaffna"
+    }
+  ],
+  "creativeWork": [
+    {
+      "title": "Poster for Seminar Series on Industrial Dialogue",
+      "organization": "Faculty of Management Studies and Commerce, University of Jaffna",
+      "year": "2021",
+      "type": "poster"
+    },
+    {
+      "title": "6th International Conference on Contemporary Management Design Package",
+      "organization": "University of Jaffna",
+      "year": "2021",
+      "type": "conference",
+      "deliverables": [
+        "Invitation",
+        "Stage Banner",
+        "Poster",
+        "Bag",
+        "Cover of the proceeding",
+        "Certificate designs"
+      ]
+    },
+    {
+      "title": "Official Website Restructure and Redesign",
+      "organization": "Faculty of Management Studies and Commerce, University of Jaffna",
+      "year": "2020",
+      "type": "website"
+    },
+    {
+      "title": "1st Doctoral Colloquium Design Package",
+      "organization": "Faculty of Management Studies and Commerce, University of Jaffna",
+      "year": "2021",
+      "type": "event",
+      "deliverables": ["Poster", "Certificates"]
+    },
+    {
+      "title": "Webinar Series Posters",
+      "organization": "Business Incubation Cell, Faculty of Management Studies and Commerce, University of Jaffna",
+      "period": "2020 to 2021",
+      "type": "series"
+    },
+    {
+      "title": "Career Fair Poster",
+      "organization": "Faculty of Management Studies and Commerce, University of Jaffna",
+      "year": "2021",
+      "type": "poster"
+    },
+    {
+      "title": "Career Guidance Webinar-2020 Poster",
+      "organization": "Career Guidance Cell, Faculty of Management Studies and Commerce, University of Jaffna",
+      "year": "2020",
+      "type": "poster"
+    },
+    {
+      "title": "Career Fairs Leaflets",
+      "organization": "Faculty of Science, University of Jaffna",
+      "years": ["2014", "2015"],
+      "type": "leaflet"
+    }
+  ],
+  "institutionalDevelopment": [
+    {
+      "title": "Student Information System",
+      "organization": "Faculty of Management Studies and Commerce, University of Jaffna",
+      "period": "2020 to date",
+      "role": "Developer and Administrator"
+    },
+    {
+      "title": "Student Enrollment System",
+      "organization": "University of Jaffna",
+      "period": "2020 to date",
+      "role": "Developer and Administrator"
+    },
+    {
+      "title": "Google for Education (G Suite)",
+      "organization": "Faculty of Management Studies and Commerce",
+      "period": "2020 to date",
+      "role": "Implementation and Administration",
+      "url": "https://mail.google.com/a/maco.jfn.ac.lk"
+    },
+    {
+      "title": "Learning Management System",
+      "organization": "Sri Lanka-German Training Institute",
+      "period": "2017 - 2020",
+      "role": "Implementation and Administration",
+      "url": "https://lms.slgti.com"
+    },
+    {
+      "title": "Web Server Implementation",
+      "organization": "Sri Lanka-German Training Institute",
+      "period": "2017 - 2020",
+      "role": "Support Implementation"
+    },
+    {
+      "title": "Firewall (pfSense) Implementation",
+      "organization": "Sri Lanka-German Training Institute",
+      "period": "2018 - 2020",
+      "role": "Support Implementation"
+    },
+    {
+      "title": "LMS Training and Support",
+      "organization": "Sri Lanka-German Training Institute",
+      "period": "2018 - 2020",
+      "role": "Training Provider"
+    },
+    {
+      "title": "Google for Education (G Suite)",
+      "organization": "Sri Lanka-German Training Institute",
+      "period": "2018 - 2020",
+      "role": "Implementation and Administration",
+      "url": "https://mail.google.com/a/slgti.com"
+    }
+  ]
+}

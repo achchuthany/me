@@ -1,0 +1,128 @@
+{
+  "undergraduate": {
+    "title": "Undergraduate Teaching",
+    "institution": "Faculty of Management Studies and Commerce, University of Jaffna",
+    "period": "2020 to date",
+    "courses": [
+      {
+        "code": "COM BTM 31033",
+        "title": "IT Project Management",
+        "year": "2018/2019"
+      },
+      {
+        "code": "COM BTM 31053",
+        "title": "Networking & Web Designing in Business",
+        "year": "2018/2019"
+      },
+      {
+        "code": "BBAF11052",
+        "title": "Information Technology",
+        "year": "2019/2020"
+      }
+    ]
+  },
+  "nationalDiploma": {
+    "title": "National Diploma Teaching",
+    "institution": "Sri Lanka-German Training Institute",
+    "period": "2016 to 2020",
+    "courses": [
+      {
+        "code": "K72C001M03",
+        "title": "Graphic Design",
+        "years": ["2016/2017", "2017/2018", "2018/2019"]
+      },
+      {
+        "code": "K72C001M04",
+        "title": "Software Programming",
+        "years": ["2020/2021"]
+      },
+      {
+        "code": "K72C001M07",
+        "title": "Web Programming",
+        "years": ["2016/2017", "2017/2018", "2018/2019"]
+      },
+      {
+        "code": "K72C001M08",
+        "title": "Local Area Networks",
+        "years": ["2017/2018", "2018/2019"]
+      },
+      {
+        "code": "BITSPC",
+        "title": "Software Programming Concepts",
+        "years": ["2020/2021"]
+      },
+      {
+        "code": "BITFON",
+        "title": "Fundamentals of Networking",
+        "years": ["2016/2017", "2017/2018"]
+      },
+      {
+        "code": "BITDSP",
+        "title": "Design and Develop Static Web Pages",
+        "years": ["2018/2019"]
+      },
+      {
+        "code": "K72S004U08",
+        "title": "Develop Graphics for Online / Print Media",
+        "years": ["2016/2017"]
+      },
+      {
+        "code": "K72S004U03",
+        "title": "Prepare spreadsheets",
+        "years": ["2016/2017"]
+      }
+    ]
+  },
+  "higherNationalDiploma": {
+    "title": "Higher National Diploma Teaching",
+    "institution": "Sri Lanka Institute of Advanced Technological Education",
+    "position": "Visiting Lecturer",
+    "courses": [
+      {
+        "code": "HNDIT11034",
+        "title": "Structured Programming",
+        "year": "2019/2020"
+      },
+      {
+        "code": "HNDIT12123",
+        "title": "Systems Analysis and Design",
+        "year": "2018/2019"
+      },
+      {
+        "code": "HNDIT12112",
+        "title": "Data Structures and Algorithms",
+        "year": "2018/2019"
+      },
+      {
+        "code": "HNDIT24022",
+        "title": "Open Source Systems",
+        "year": "2018/2019"
+      },
+      {
+        "code": "HNDIT23051",
+        "title": "Mini Project",
+        "year": "2019/2020"
+      }
+    ]
+  },
+  "resourcePerson": {
+    "title": "Resource Person",
+    "workshops": [
+      {
+        "title": "Training Workshop on Maintaining Website using WordPress",
+        "audience": "Management Assistants and Technical Officers of the University of Jaffna",
+        "year": "2023"
+      },
+      {
+        "title": "Workshop on Learning Management System",
+        "audience": "Academic Staff of Sri Lanka-German Training Institute",
+        "date": "January 2019"
+      },
+      {
+        "title": "Workshop on EduRoam",
+        "audience": "Academic Staff and Students of Sri Lanka-German Training Institute",
+        "date": "September 2020"
+      }
+    ]
+  }
+}

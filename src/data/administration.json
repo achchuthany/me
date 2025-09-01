@@ -1,0 +1,63 @@
+{
+  "headPositions": [
+    {
+      "title": "Head of Department",
+      "organization": "Department of Information and Communication Technology, Sri Lanka-German Training Institute",
+      "period": "03/07/2017 – 01/07/2020",
+      "type": "head"
+    }
+  ],
+  "memberPositions": [
+    {
+      "title": "Management Studies and Commerce Faculty Board",
+      "organization": "University of Jaffna",
+      "period": "2020 to date",
+      "type": "board"
+    },
+    {
+      "title": "Management Studies and Commerce Faculty Digital Transformation Committee",
+      "organization": "University of Jaffna",
+      "period": "2020 to date",
+      "type": "committee"
+    },
+    {
+      "title": "Computer Society of Sri Lanka",
+      "organization": "Professional Society",
+      "period": "2018 to date",
+      "type": "society"
+    },
+    {
+      "title": "Technical Evaluation Committee",
+      "organization": "Sri Lanka-German Training Institute",
+      "period": "2017 to 2020",
+      "type": "committee"
+    }
+  ],
+  "responsibilities": {
+    "headDepartment": [
+      "Strategic planning and department management",
+      "Academic program oversight and development",
+      "Staff supervision and resource management",
+      "Industry collaboration and partnership development",
+      "Quality assurance and curriculum enhancement"
+    ],
+    "facultyBoard": [
+      "Academic policy development and implementation",
+      "Strategic decision making for faculty advancement",
+      "Resource allocation and budget planning",
+      "Student affairs and academic standards maintenance"
+    ],
+    "digitalTransformation": [
+      "Leading digital initiatives and technology integration",
+      "Digital infrastructure planning and implementation",
+      "Change management for digital adoption",
+      "Training and capacity building for digital tools"
+    ],
+    "technicalEvaluation": [
+      "Assessment of technical proposals and projects",
+      "Quality evaluation of technical deliverables",
+      "Technical standard compliance verification",
+      "Recommendation for technical improvements"
+    ]
+  }
+}

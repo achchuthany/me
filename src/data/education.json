@@ -1,0 +1,75 @@
+{
+  "education": [
+    {
+      "id": 1,
+      "institution": "University of Peradeniya",
+      "degree": "Master of Science",
+      "field": "Computer Science",
+      "startDate": "2016-01",
+      "endDate": "2018-12",
+      "gpa": "First Class",
+      "location": "Peradeniya, Sri Lanka",
+      "achievements": [
+        "Completed advanced research in computer science",
+        "Specialized in software engineering and system design",
+        "Thesis on modern web application development"
+      ],
+      "coursework": [
+        "Advanced Software Engineering",
+        "Research Methodology",
+        "Advanced Database Systems",
+        "System Analysis and Design",
+        "Advanced Web Technologies"
+      ]
+    },
+    {
+      "id": 2,
+      "institution": "University of Jaffna",
+      "degree": "Bachelor of Science",
+      "field": "Computer Science",
+      "startDate": "2011-01",
+      "endDate": "2015-12",
+      "gpa": "First Class",
+      "location": "Jaffna, Sri Lanka",
+      "achievements": [
+        "Graduated with First Class Honors",
+        "Strong foundation in computer science fundamentals",
+        "Specialized in software development and programming"
+      ],
+      "coursework": [
+        "Programming Fundamentals",
+        "Data Structures and Algorithms",
+        "Software Engineering",
+        "Database Management Systems",
+        "Computer Networks",
+        "Web Development"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "name": "Teaching Excellence Certificate",
+      "issuer": "University of Jaffna",
+      "date": "2020-01",
+      "credentialId": "UOJ-TEACH-001",
+      "validUntil": "Permanent"
+    },
+    {
+      "id": 2,
+      "name": "Software Engineering Professional",
+      "issuer": "IEEE Computer Society",
+      "date": "2019-06",
+      "credentialId": "IEEE-SE-2019",
+      "validUntil": "2024-06"
+    },
+    {
+      "id": 3,
+      "name": "Web Development Specialization",
+      "issuer": "Coursera",
+      "date": "2018-03",
+      "credentialId": "COURSERA-WEB-456",
+      "validUntil": "Permanent"
+    }
+  ]
+}

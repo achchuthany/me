@@ -1,0 +1,45 @@
+{
+  "experiences": [
+    {
+      "id": 1,
+      "company": "University of Jaffna",
+      "position": "Instructor in Information Technology",
+      "location": "Faculty of Management Studies and Commerce, Jaffna, Sri Lanka",
+      "startDate": "2018-12",
+      "endDate": null,
+      "current": true,
+      "description": "Teaching Information Technology courses and sharing knowledge and expertise with students. Committed to providing quality education and developing practical skills in computer science and software engineering.",
+      "technologies": [
+        "Java",
+        "C++",
+        "Python",
+        "Web Development",
+        "Database Management",
+        "Software Engineering"
+      ],
+      "achievements": [
+        "Successfully mentored hundreds of students in IT fundamentals",
+        "Developed curriculum for modern programming languages",
+        "Implemented practical software development projects",
+        "Provided software solutions to university departments"
+      ]
+    },
+    {
+      "id": 2,
+      "company": "University of Jaffna",
+      "position": "Software Developer & Solutions Provider",
+      "location": "Jaffna, Sri Lanka",
+      "startDate": "2015-01",
+      "endDate": "2018-11",
+      "current": false,
+      "description": "Provided software solutions to various departments at the University of Jaffna. Developed student information systems and enrollment management systems to streamline university operations.",
+      "technologies": ["PHP", "Laravel", "JavaScript", "MySQL", "HTML", "CSS"],
+      "achievements": [
+        "Developed Student Information System for Centre for Open and Distance Learning",
+        "Created Student Enrollment System for University of Jaffna",
+        "Built Student Information System for Faculty of Management Studies and Commerce",
+        "Improved university administrative processes through automation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Student Information System for Centre for Open and Distance Learning",
+      "description": "A comprehensive student information system developed for the Centre for Open and Distance Learning at the University of Jaffna to manage student records, enrollment, and academic progress.",
+      "longDescription": "This system streamlines the management of distance learning students, providing features for student registration, course enrollment, grade management, and progress tracking. Built with PHP and Laravel framework for robust performance and scalability.",
+      "image": "/assets/projects/codl-sis.jpg",
+      "technologies": [
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ],
+      "category": "Education Management System",
+      "status": "Completed",
+      "startDate": "2021-01",
+      "endDate": "2022-08",
+      "githubUrl": "https://github.com/achchuthany/codl-sis",
+      "liveUrl": "https://www.achchuthan.lk/2022/08/codlsis.html",
+      "featured": true,
+      "features": [
+        "Student registration and profile management",
+        "Course enrollment and scheduling",
+        "Grade management and transcript generation",
+        "Academic progress tracking",
+        "Administrative dashboard",
+        "Reporting and analytics"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Student Enrollment System for University of Jaffna",
+      "description": "A modern enrollment system designed to streamline the student registration process at the University of Jaffna, improving efficiency and reducing administrative workload.",
+      "longDescription": "This enrollment system revolutionizes the student admission process by providing an online platform for applications, document submission, and enrollment management. The system handles the entire enrollment lifecycle from application to course registration.",
+      "image": "/assets/projects/myuoj.jpg",
+      "technologies": [
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "JavaScript",
+        "jQuery",
+        "Bootstrap"
+      ],
+      "category": "University Management System",
+      "status": "Completed",
+      "startDate": "2021-06",
+      "endDate": "2022-08",
+      "githubUrl": "https://github.com/achchuthany/myuoj",
+      "liveUrl": "https://www.achchuthan.lk/2022/08/myuoj.html",
+      "featured": true,
+      "features": [
+        "Online application submission",
+        "Document upload and verification",
+        "Enrollment status tracking",
+        "Course registration management",
+        "Administrative dashboard",
+        "Automated notifications"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Student Information System for Faculty of Management Studies and Commerce",
+      "description": "A comprehensive student information system designed specifically for the Faculty of Management Studies and Commerce to manage academic records and student data.",
+      "longDescription": "This student information system provides a centralized platform for managing all aspects of student academic life including enrollment, grades, attendance, and academic progress tracking. The system is tailored to meet the specific needs of the Faculty of Management Studies and Commerce.",
+      "image": "/assets/projects/macosis.jpg",
+      "technologies": [
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "JavaScript",
+        "Vue.js",
+        "Bootstrap"
+      ],
+      "category": "Faculty Management System",
+      "status": "Completed",
+      "startDate": "2020-01",
+      "endDate": "2021-06",
+      "githubUrl": "https://github.com/achchuthany/macosis",
+      "liveUrl": "https://www.achchuthan.lk/2021/06/macosis.html",
+      "featured": true,
+      "features": [
+        "Student profile management",
+        "Academic records tracking",
+        "Attendance management",
+        "Grade book and transcript generation",
+        "Faculty dashboard",
+        "Parent/Guardian portal"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Personal Portfolio Website",
+      "description": "A modern, responsive portfolio website built with React and Tailwind CSS, featuring dark mode support and smooth animations.",
+      "longDescription": "This portfolio website showcases my professional experience, projects, and skills with a focus on modern design principles, accessibility, and performance optimization.",
+      "image": "/assets/projects/portfolio.jpg",
+      "technologies": ["React", "Tailwind CSS", "Vite", "React Router"],
+      "category": "Portfolio",
+      "status": "In Progress",
+      "startDate": "2024-08",
+      "endDate": null,
+      "githubUrl": "https://github.com/achchuthany/my-profile",
+      "liveUrl": "https://www.achchuthan.lk",
+      "featured": true,
+      "features": [
+        "Responsive design",
+        "Dark mode support",
+        "Smooth animations",
+        "SEO optimized",
+        "Fast loading times",
+        "Accessible design"
+      ]
+    }
+  ]
+}
